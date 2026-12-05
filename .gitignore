@@ -1,0 +1,19 @@
+
+# Database credentials
+config/database.php
+.env
+
+# Database backups
+*.sql
+*.sql.zip
+
+# User transaction receipts
+uploads/receipts/*
+
+# Archives
+*.zip
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

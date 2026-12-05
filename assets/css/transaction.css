@@ -1,0 +1,342 @@
+
+/* ========================================
+   TRANSACTION PAGE
+======================================== */
+
+.transaction-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background: #fcf8f5;
+}
+
+.transaction-card {
+    width: 100%;
+    max-width: 550px;
+    background: #fffdfb;
+    border: 1px solid #f0e8e2;
+    border-radius: 22px;
+    padding: 35px;
+    box-shadow: 0 10px 35px rgba(89, 75, 69, .06);
+}
+
+/* ========================================
+   BACK LINK
+======================================== */
+
+.back-link {
+    display: inline-block;
+    color: #a96670;
+    text-decoration: none;
+    font-size: 12px;
+    transition: .2s;
+}
+
+.back-link:hover {
+    color: #80505a;
+    transform: translateX(-3px);
+}
+
+/* ========================================
+   FORM HEADING
+======================================== */
+
+.form-heading {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.form-heading > span {
+    display: block;
+    font-size: 42px;
+    color: #c9828d;
+    margin-bottom: 10px;
+}
+
+.form-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #594b45;
+    margin: 10px 0;
+}
+
+.form-heading > p:last-child {
+    font-size: 12px;
+    color: #a8958c;
+}
+
+/* ========================================
+   FORM LABEL
+======================================== */
+
+.transaction-card form > label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6e5b54;
+    margin: 20px 0 9px;
+}
+
+/* ========================================
+   SELECT TARGET
+======================================== */
+
+.transaction-card select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #eadfd9;
+    border-radius: 11px;
+    background: #fff;
+    color: #594b45;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.transaction-card select:focus {
+    border-color: #c9828d;
+    box-shadow: 0 0 0 3px rgba(201, 130, 141, .10);
+}
+
+/* ========================================
+   TRANSACTION TYPE
+======================================== */
+
+.type-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.type-option {
+    display: block;
+    cursor: pointer;
+}
+
+.type-option input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.type-option span {
+    display: block;
+    text-align: center;
+    padding: 14px 8px;
+    border: 1px solid #eadfd9;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #8d7b73;
+    background: #fff;
+    transition: .2s;
+}
+
+.type-option:hover span {
+    border-color: #c9828d;
+    background: #fff9f8;
+}
+
+.type-option input:checked + span {
+    background: #f8e9e9;
+    color: #a96670;
+    border-color: #c9828d;
+    font-weight: 600;
+}
+
+.type-option input:focus-visible + span {
+    outline: 2px solid #c9828d;
+    outline-offset: 3px;
+}
+
+/* ========================================
+   INPUT FIELDS
+======================================== */
+
+.transaction-card input[type="number"],
+.transaction-card input[type="date"],
+.transaction-card input[type="file"],
+.transaction-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #eadfd9;
+    border-radius: 11px;
+    background: #fff;
+    color: #594b45;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: .2s;
+}
+
+.transaction-card input:focus,
+.transaction-card textarea:focus {
+    border-color: #c9828d;
+    box-shadow: 0 0 0 3px rgba(201, 130, 141, .10);
+}
+
+.transaction-card input::placeholder,
+.transaction-card textarea::placeholder {
+    color: #b9aaa3;
+}
+
+/* ========================================
+   AMOUNT INPUT
+======================================== */
+
+.amount-input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #eadfd9;
+    border-radius: 11px;
+    padding-left: 13px;
+    background: #fff;
+    transition: .2s;
+}
+
+.amount-input:focus-within {
+    border-color: #c9828d;
+    box-shadow: 0 0 0 3px rgba(201, 130, 141, .10);
+}
+
+.amount-input span {
+    color: #a8958c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.amount-input input {
+    flex: 1;
+    min-width: 0;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent;
+}
+
+/* ========================================
+   TEXTAREA
+======================================== */
+
+.transaction-card textarea {
+    resize: vertical;
+    min-height: 85px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   FILE UPLOAD
+======================================== */
+
+.transaction-card input[type="file"] {
+    padding: 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.transaction-card input[type="file"]::file-selector-button {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-right: 10px;
+    background: #f8e9e9;
+    color: #a96670;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.transaction-card input[type="file"]::file-selector-button:hover {
+    background: #f1dadd;
+}
+
+.file-note {
+    display: block;
+    color: #a8958c;
+    font-size: 10px;
+    margin-top: 7px;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: #b77e83;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 28px;
+    text-align: center;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.submit-button:hover {
+    background: #98646a;
+    box-shadow: 0 5px 15px rgba(152, 100, 106, .15);
+    transform: translateY(-1px);
+}
+
+.submit-button:active {
+    transform: translateY(0);
+}
+
+/* ========================================
+   ERROR MESSAGE
+======================================== */
+
+.form-error {
+    background: #fce9e9;
+    color: #a33b3b;
+    border: 1px solid #f4d4d4;
+    border-radius: 10px;
+    padding: 13px;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 500px) {
+    .transaction-page {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    .transaction-card {
+        padding: 25px 20px;
+        border-radius: 18px;
+    }
+
+    .form-heading {
+        margin: 25px 0;
+    }
+
+    .form-heading h1 {
+        font-size: 24px;
+    }
+
+    .type-options {
+        gap: 8px;
+    }
+
+    .type-option span {
+        padding: 13px 5px;
+        font-size: 11px;
+    }
+}
+
